@@ -32,5 +32,4 @@ Browser bookmarklet to extract glassdoor reviews without logging in or contribut
 -  **Output** results, either you can copy or download
 <img width="873" height="490" alt="image" src="https://github.com/user-attachments/assets/5974f506-14e6-45e6-b61f-396f99783a67" />
 
--  
-- 
+
