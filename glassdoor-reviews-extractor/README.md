@@ -1,5 +1,5 @@
 ## What is this Bookmarklet for?
-Browser bookmarklet to extract glassdoor reviews without logging in or contributing any review
+Browser bookmarklet to extract glassdoor reviews without log in or submit any review.
 
 ## What it can do?
 - Input no of Glassdoor review pages to extract
