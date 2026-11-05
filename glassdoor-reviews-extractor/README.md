@@ -2,7 +2,7 @@
 Browser bookmarklet to extract glassdoor reviews without log in or submit any review.
 
 ## What it can do?
-- Gets PROS, CONS, DATE of glassdoor reviews
+- Gets PROS, CONS, DATE of glassdoor reviews for the number of pages you entered in pop up input
 - Either you can copy from pop up or download in csv file
 - Shows progress bar while downlaoding and you can pause or stop in middle if needed
 
