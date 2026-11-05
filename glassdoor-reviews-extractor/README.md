@@ -13,7 +13,7 @@ Browser bookmarklet to extract glassdoor reviews without log in or submit any re
 
 ----
 
-- Provide name of the bookmark, add the JS script in the URL and save
+- Provide name of the bookmark, add the [JS script](https://github.com/LunaReX-bit/Bookmarklets/blob/main/glassdoor-reviews-extractor/glassdoor-reviews-extractor.js) in the URL and save
 <img width="691" height="405" alt="image" src="https://github.com/user-attachments/assets/ece9671d-4cf1-4a8f-aa40-efc38f2d3477" />
 
 -----
