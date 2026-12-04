@@ -9,7 +9,7 @@ Browser bookmarklet that lets you read **paywalled Medium** articles through Fre
 
 ----
 
-- Provide name of the bookmark, add the JS Script in the URL and save
+- Provide name of the bookmark, add the [JS Script](https://github.com/LunaReX-bit/Bookmarklets/blob/main/medium-reader/read_medium_paywalled_articles.js) in the URL and save
 <img width="792" height="439" alt="image" src="https://github.com/user-attachments/assets/a58c755d-fc42-409b-94c0-3f1d7a6a6718" />
 
 ----
