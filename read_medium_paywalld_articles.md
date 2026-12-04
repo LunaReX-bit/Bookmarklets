@@ -1,9 +1,9 @@
 ## What is this Bookmarklet for?
-Browser bookmarklet to read **paywalled Medium** artciles without membership.
+Browser bookmarklet that lets you read **paywalled Medium** articles through Freedium without a Medium membership.
 
 
-## How to setup or use?
-- **Ctrl+Shift+O** keyboard shortcut in web browsers to open **Bookmarks Manager**
+## How to setup and use?
+- **Ctrl+Shift+O** keyboard shortcut in chrome to open **Bookmarks Manager**
 - Add new bookmark
 <img width="934" height="182" alt="image" src="https://github.com/user-attachments/assets/8ef050c4-45de-4bdc-af24-a48d6042d651" />
 
